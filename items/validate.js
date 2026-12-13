@@ -2,7 +2,7 @@
 const fs = require("fs");
 const D = ["SCENE", "PRIMARY", "SECONDARY", "TREAT", "OPS"];
 const B = [-1.5, -1, -0.5, 0, 0.5, 1, 1.5];
-const SRC = ["AHA", "STD", "START", "ERG", "FTG", "SMR", "NRP"];
+const SRC = ["AHA", "STD", "START", "ERG", "FTG", "SMR", "NRP", "EHS"];
 let total = 0, errs = 0;
 const seenIds = new Set();
 for (const f of process.argv.slice(2)) {

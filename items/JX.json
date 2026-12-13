@@ -1,0 +1,614 @@
+[
+  {
+    "id": "JX-001",
+    "d": "PRIMARY",
+    "topic": "Airway",
+    "concept": "suction-before-ventilation",
+    "b": -1,
+    "lvl": "F",
+    "type": "mc",
+    "stem": "A 34-year-old man fell about 15 feet from a ladder. He is unresponsive. Your partner is holding manual spinal stabilization and a jaw-thrust. You hear gurgling, and blood is pooling in the back of his mouth. RR 8 and shallow, radial pulse 110. What should you do FIRST?",
+    "opts": [
+      "Suction the oropharynx until the airway is clear",
+      "Begin ventilations with a bag-valve mask and oxygen",
+      "Insert an oropharyngeal airway sized from the corner of the mouth",
+      "Apply a nonrebreather mask at 15 L/min"
+    ],
+    "ans": 0,
+    "key": "Gurgling means fluid in the airway; clear it with suction before you ventilate or insert an adjunct.",
+    "why": "The jaw-thrust has opened the airway, but blood is obstructing it. Suctioning first keeps blood from being forced into the lungs and makes the ventilations that follow effective.",
+    "wrong": [
+      "",
+      "He needs ventilation, but bagging through blood pushes it into the lower airway; suction comes first.",
+      "An OPA is correct after the airway is cleared; placing it now can push blood and clots deeper.",
+      "A nonrebreather needs adequate breathing; RR 8 and shallow with an obstructed airway is not adequate."
+    ],
+    "path": "Blood in the pharynx blocks airflow and can be aspirated. Aspiration causes hypoxia and chemical pneumonitis, and an obstructed airway makes every later intervention useless.",
+    "prin": "Open (manual maneuver) → Clear (suction) → Maintain (OPA/NPA) → Ventilate.",
+    "trap": "Seeing RR 8 and jumping straight to the BVM. Ventilation is right, but not before the airway is clear.",
+    "ko": "Gurgling(그르렁) = 액체 → suction 먼저. 외우기: \"Open → Suck → Stick(OPA) → Squeeze(BVM)\". 피를 BVM으로 밀어 넣으면 폐로 들어갑니다(aspiration).",
+    "src": "STD",
+    "ch": 10
+  },
+  {
+    "id": "JX-002",
+    "d": "PRIMARY",
+    "topic": "Cardiac arrest",
+    "concept": "resume-compressions-after-shock",
+    "b": -1,
+    "lvl": "F",
+    "type": "mc",
+    "stem": "You and your partner are working an adult cardiac arrest in a shopping mall. The AED advises a shock, everyone is clear, and the shock is delivered. What should happen next?",
+    "opts": [
+      "Check for a carotid pulse for no more than 10 seconds",
+      "Press analyze again to confirm the rhythm has changed",
+      "Resume chest compressions immediately, starting a new 2-minute cycle",
+      "Give two rescue breaths before restarting compressions"
+    ],
+    "ans": 2,
+    "key": "After a shock, go straight back to compressions; pulse and rhythm are rechecked only after 2 minutes of CPR.",
+    "why": "Even a successful shock is usually followed by a period of weak or absent cardiac output. Restarting compressions immediately keeps blood flowing to the heart and brain while the heart recovers.",
+    "wrong": [
+      "A pulse check right after the shock delays compressions; it is done at the next 2-minute analysis.",
+      "Re-analyzing immediately adds a hands-off pause; the AED will prompt analysis after 2 minutes.",
+      "",
+      "Adult CPR resumes with compressions, not breaths, after a shock."
+    ],
+    "path": "After defibrillation the myocardium is stunned. Coronary perfusion pressure falls within seconds of stopping compressions and takes several compressions to rebuild.",
+    "prin": "Minimize hands-off time: shock → compressions immediately → reassess at 2 minutes.",
+    "trap": "Checking a pulse right after the shock because it \"feels\" logical.",
+    "ko": "쇼크 후 = 바로 가슴압박. 맥박 확인은 2분 후. 외우기: \"Shock → Push\" (충격 후 바로 누르기).",
+    "src": "AHA"
+  },
+  {
+    "id": "JX-003",
+    "d": "TREAT",
+    "topic": "Medications",
+    "concept": "nitro-pde5-contraindication",
+    "b": -0.5,
+    "lvl": "A",
+    "type": "mc",
+    "stem": "A 62-year-old man has crushing substernal chest pain that began 30 minutes ago. He is alert, skin pale and sweaty. BP 148/90, HR 96, RR 20, SpO2 95%. He has prescribed nitroglycerin tablets and asks you to help him take one. Which finding indicates a contraindication to assisting with his nitroglycerin?",
+    "opts": [
+      "He took 324 mg of aspirin at home 15 minutes ago",
+      "He took sildenafil for erectile dysfunction 6 hours ago",
+      "He already took one of his own nitroglycerin tablets 10 minutes ago without relief",
+      "His heart rate is 96 beats per minute"
+    ],
+    "ans": 1,
+    "key": "Recent use of a PDE-5 inhibitor (sildenafil, tadalafil, vardenafil) is a contraindication to nitroglycerin.",
+    "why": "PDE-5 inhibitors and nitroglycerin both dilate blood vessels through the same pathway, and together they can cause sudden, severe hypotension. With sildenafil taken 6 hours ago, nitroglycerin should be withheld and medical direction informed.",
+    "wrong": [
+      "Aspirin already taken is not a contraindication to nitroglycerin; it only means no further aspirin is needed.",
+      "",
+      "One prior dose without relief is common; a repeat dose is allowed per protocol and medical direction, so this is not a contraindication.",
+      "HR 96 is not a contraindication; concern applies to bradycardia or marked tachycardia per protocol."
+    ],
+    "path": "Nitroglycerin releases nitric oxide, which raises cGMP and relaxes vascular smooth muscle. PDE-5 inhibitors block cGMP breakdown, so the combined effect produces profound vasodilation and hypotension.",
+    "prin": "Before every medication, check the five rights and the contraindications: BP, recent PDE-5 inhibitor, and patient condition.",
+    "trap": "Focusing on the BP (which is acceptable) and missing the medication history.",
+    "ko": "Nitro 금기 = 최근 발기부전약(PDE-5: sildenafil/Viagra, tadalafil/Cialis). 외우기: \"Viagra + Nitro = 혈압 바닥\". 같은 혈관 확장 경로를 공유합니다.",
+    "src": "STD",
+    "ch": 14
+  },
+  {
+    "id": "JX-004",
+    "d": "TREAT",
+    "topic": "Respiratory",
+    "concept": "cpap-contraindication-ams",
+    "b": 1,
+    "lvl": "C",
+    "type": "mc",
+    "stem": "A 78-year-old woman with CHF had severe shortness of breath, crackles in both lungs, RR 32 and SpO2 86%. You started CPAP per protocol and she improved at first. Ten minutes into transport she becomes difficult to arouse, responds only to painful stimuli, and her breathing slows to 8 per minute and shallow. Which intervention is MOST appropriate now?",
+    "opts": [
+      "Increase the CPAP pressure per protocol to improve oxygenation",
+      "Leave CPAP in place and reassess her SpO2 in 5 minutes",
+      "Remove CPAP and place a nonrebreather mask at 15 L/min",
+      "Remove CPAP and begin ventilations with a bag-valve mask and oxygen"
+    ],
+    "ans": 3,
+    "key": "CPAP requires a patient who is awake and breathing adequately; a falling mental status or RR means switch to BVM ventilation.",
+    "why": "CPAP only supports spontaneous breaths. She can no longer protect her airway or breathe adequately, so she now needs positive-pressure ventilation with a BVM.",
+    "wrong": [
+      "More CPAP pressure does nothing for an inadequate respiratory rate and raises aspiration risk.",
+      "Waiting 5 minutes with inadequate breathing and a decreasing mental status allows hypoxia to worsen.",
+      "A nonrebreather also depends on adequate breathing; RR 8 and shallow needs ventilation, not a mask.",
+      ""
+    ],
+    "path": "In CHF, raised pulmonary capillary pressure floods the alveoli. Rising CO2 and hypoxia from fatigue depress the respiratory drive, so mental status drops as respiratory failure develops.",
+    "prin": "Reassess after every intervention. If the patient no longer meets the indications for a device, change the treatment.",
+    "trap": "Thinking \"CPAP was working, so give more CPAP.\" A drop in LOC and RR is a contraindication, not a reason to increase pressure.",
+    "ko": "CPAP = 의식 있고 스스로 숨 쉬는 환자만. 의식↓ + RR↓ → CPAP 떼고 BVM. 외우기: \"CPAP은 도와주는 것, BVM은 대신 쉬어 주는 것\".",
+    "src": "STD",
+    "ch": 10
+  },
+  {
+    "id": "JX-005",
+    "d": "PRIMARY",
+    "topic": "Hemorrhage control",
+    "concept": "tourniquet-life-threatening-extremity-bleed",
+    "b": -0.5,
+    "lvl": "A",
+    "type": "mc",
+    "stem": "A 25-year-old man laid down his motorcycle on a highway. He is awake, talking, and says his leg hurts. Bright red blood is spurting from a wound on his upper right thigh, and a large pool is forming under him. RR 24, radial pulse 124 and weak. The scene is safe. What should you do FIRST?",
+    "opts": [
+      "Assess his airway and breathing, then manage the bleeding",
+      "Apply high-flow oxygen by nonrebreather mask",
+      "Elevate the leg and apply a pressure dressing, then reassess",
+      "Apply a tourniquet high on the thigh above the wound and tighten until the bleeding stops"
+    ],
+    "ans": 3,
+    "key": "Life-threatening external bleeding is controlled before airway and breathing (X-ABC); a spurting extremity wound needs a tourniquet.",
+    "why": "He is talking, so his airway is open, and the spurting arterial bleed will kill him within minutes. A tourniquet placed proximal to the wound and tightened until bleeding stops is the fastest reliable control.",
+    "wrong": [
+      "His airway is clearly patent because he is talking; exsanguinating hemorrhage takes priority.",
+      "Oxygen does not help if he keeps losing the blood that carries it.",
+      "Elevation is not reliable and a pressure dressing is too slow for spurting arterial bleeding with signs of shock.",
+      ""
+    ],
+    "path": "Arterial bleeding from the femoral system can drain a large share of blood volume in a few minutes. Tachycardia with a weak radial pulse shows he is already compensating for hemorrhagic shock.",
+    "prin": "X-ABC: eXsanguinating hemorrhage first in trauma, then airway, breathing, circulation.",
+    "trap": "Applying ABC by rote when a talking patient already has an airway.",
+    "ko": "말하고 있음 = 기도 OK. 뿜어져 나오는 출혈(spurting) → tourniquet 먼저. 외우기: \"X-ABC — 피가 먼저 죽인다\".",
+    "src": "STD"
+  },
+  {
+    "id": "JX-006",
+    "d": "PRIMARY",
+    "topic": "Shock",
+    "concept": "compensated-shock-normal-bp",
+    "b": 0.5,
+    "lvl": "C",
+    "type": "mc",
+    "stem": "A 29-year-old woman has sudden lower abdominal pain that started an hour ago, worse on the left. Her last menstrual period was about 7 weeks ago. She is anxious and says she feels faint when she stands. BP 108/72, HR 124, RR 22, skin pale, cool and moist, capillary refill 3 seconds. Which finding should be of GREATEST concern?",
+    "opts": [
+      "Heart rate of 124 with pale, cool, moist skin",
+      "Blood pressure of 108/72",
+      "Pain rated 8 out of 10 in the left lower quadrant",
+      "Respiratory rate of 22"
+    ],
+    "ans": 0,
+    "key": "Tachycardia with pale, cool, moist skin signals compensated shock even when the blood pressure is still normal.",
+    "why": "Her body is maintaining blood pressure by speeding the heart and constricting peripheral vessels. With a possible ruptured ectopic pregnancy, these signs point to internal bleeding and early shock, and she needs rapid transport.",
+    "wrong": [
+      "",
+      "A normal BP is reassuring only on the surface; young adults keep their BP until they have lost a large volume of blood.",
+      "Pain severity does not measure perfusion; it describes the problem but not how sick she is.",
+      "RR 22 is mildly elevated and fits shock, but it is less specific than the heart rate and skin findings."
+    ],
+    "path": "Blood loss lowers venous return and stroke volume. Baroreceptors trigger sympathetic release: heart rate rises and skin vessels constrict, keeping blood pressure normal until compensation fails, often suddenly.",
+    "prin": "Judge perfusion by heart rate, skin, mental status and capillary refill together; do not wait for hypotension.",
+    "trap": "\"BP is normal, so she is stable.\" Hypotension is a late sign of shock.",
+    "ko": "Compensated shock = 혈압 정상 + 빈맥 + 차고 창백하고 축축한 피부. 저혈압은 늦은 신호. 외우기: \"BP는 마지막에 떨어진다\". 가임기 여성 + 복통 + 생리 지연 = ectopic pregnancy 의심.",
+    "src": "STD",
+    "ch": 13
+  },
+  {
+    "id": "JX-007",
+    "d": "SECONDARY",
+    "topic": "Neurologic",
+    "concept": "check-glucose-stroke-mimic",
+    "b": 0.5,
+    "lvl": "C",
+    "type": "mc",
+    "stem": "A 70-year-old man with insulin-dependent diabetes is found by his wife with slurred speech and right-sided facial droop. She last saw him normal 40 minutes ago. He is awake but confused. BP 168/94, HR 88, RR 18, SpO2 96%. Your protocol includes blood glucose monitoring. What is the MOST appropriate next step?",
+    "opts": [
+      "Give oral glucose because he is a diabetic with altered mental status",
+      "Check his blood glucose level before finalizing your assessment and destination",
+      "Give 324 mg of aspirin for a suspected stroke",
+      "Lay him flat with the legs elevated to improve blood flow to the brain"
+    ],
+    "ans": 1,
+    "key": "Hypoglycemia can mimic a stroke; check the glucose in any patient with new neurologic deficits.",
+    "why": "A low blood sugar can cause slurred speech, facial droop and one-sided weakness. Checking the glucose takes seconds and changes both treatment and destination, while his stroke time window is protected by quick transport.",
+    "wrong": [
+      "Oral glucose without a reading treats a guess; a facial droop and slurred speech also raise concern about his ability to swallow safely.",
+      "",
+      "Aspirin is not given for stroke in the field; a hemorrhagic stroke cannot be ruled out without imaging.",
+      "Legs elevated flat does not treat stroke and can increase aspiration risk in a patient with impaired swallowing."
+    ],
+    "path": "Brain cells depend almost entirely on glucose. When glucose is low, neurons in one region can fail first and produce focal deficits that look exactly like an ischemic stroke.",
+    "prin": "Rule out the treatable mimic quickly, then note last known well time and transport to a stroke-capable center.",
+    "trap": "Choosing aspirin because it is given for chest pain. Stroke may be a bleed.",
+    "ko": "Stroke 증상 + 당뇨 → 혈당 먼저 체크(stroke mimic). 뇌졸중에 aspirin 안 줌(출혈성일 수 있음). 외우기: \"Stroke? Sugar 먼저\". Last known well 시간 꼭 기록.",
+    "src": "STD",
+    "ch": 13
+  },
+  {
+    "id": "JX-008",
+    "d": "TREAT",
+    "topic": "Medications",
+    "concept": "epinephrine-first-anaphylaxis",
+    "b": 1,
+    "lvl": "C",
+    "type": "mc",
+    "stem": "A 22-year-old woman ate a cookie that contained peanuts 10 minutes ago. She has hives on her chest, swollen lips, audible wheezing, and says her throat feels tight. BP 82/50, HR 128, RR 28, SpO2 91%. She carries both a prescribed albuterol inhaler and an epinephrine auto-injector. What should the EMT do FIRST?",
+    "opts": [
+      "Assist her with her albuterol inhaler to relieve the wheezing",
+      "Apply high-flow oxygen and reassess before giving any medication",
+      "Ask her to sit upright and use pursed-lip breathing while you prepare for transport",
+      "Assist with her epinephrine auto-injector into the lateral thigh"
+    ],
+    "ans": 3,
+    "key": "Anaphylaxis with airway, breathing or perfusion compromise is treated first with epinephrine; albuterol does not treat the reaction.",
+    "why": "She has skin signs plus respiratory compromise and hypotension, which is anaphylaxis. Epinephrine reverses the vasodilation, airway swelling and bronchospasm together, and any delay increases the risk of death.",
+    "wrong": [
+      "Albuterol eases bronchospasm only; it does not treat hypotension or airway swelling.",
+      "Oxygen is appropriate but must not delay epinephrine in a hypotensive anaphylactic patient.",
+      "Coaching breathing does nothing for an allergic reaction with shock.",
+      ""
+    ],
+    "path": "Mast cells release histamine and other mediators, causing widespread vasodilation, capillary leak, airway edema and bronchoconstriction. Epinephrine's alpha effects raise blood pressure and reduce swelling, and its beta-2 effects open the bronchioles.",
+    "prin": "Treat the cause that threatens life first; adjunct medications come after epinephrine.",
+    "trap": "Picking albuterol because wheezing is the loudest finding.",
+    "ko": "Anaphylaxis = 피부(두드러기) + 호흡곤란 또는 저혈압 → epinephrine 먼저(허벅지 바깥쪽). Albuterol은 기관지만 넓힘. 외우기: \"Epi가 왕, 나머지는 신하\".",
+    "src": "STD",
+    "ch": 14
+  },
+  {
+    "id": "JX-009",
+    "d": "TREAT",
+    "topic": "Environmental",
+    "concept": "cool-first-exertional-heat-stroke",
+    "b": 0.5,
+    "lvl": "C",
+    "type": "mc",
+    "stem": "On a hot August afternoon, a 17-year-old football player collapsed during practice. He is confused, combative, and his skin is hot and flushed. The athletic trainer has a tub of ice water ready on the sideline and reports a rectal temperature of 106°F (41.1°C). HR 142, BP 102/60, RR 30. Which intervention is MOST appropriate?",
+    "opts": [
+      "Begin whole-body cold-water immersion now and continue cooling before transport",
+      "Transport immediately with ice packs at the neck, armpits and groin",
+      "Give cold oral fluids and move him into the shade",
+      "Recheck his temperature in 10 minutes to confirm the reading"
+    ],
+    "ans": 0,
+    "key": "Exertional heat stroke is treated by rapid whole-body cooling on scene: cool first, transport second.",
+    "why": "Altered mental status with a core temperature above 104°F after exertion is exertional heat stroke. Cold-water immersion is the fastest cooling method, and survival depends on how quickly the core temperature is lowered.",
+    "wrong": [
+      "",
+      "Ice packs at pressure points cool far more slowly than immersion; transporting first delays effective cooling.",
+      "A confused, combative patient cannot safely drink, and shade alone does not lower a critical core temperature.",
+      "The diagnosis is already clear; every minute without cooling increases organ damage."
+    ],
+    "path": "Above about 104°F, heat damages cell membranes and proteins. The brain, liver, kidneys and muscles fail, and the damage depends on how long the core stays above that level.",
+    "prin": "Fix the immediate killer on scene when the definitive treatment is available there.",
+    "trap": "Assuming \"load and go\" is always right. Here the definitive treatment is the cold water on scene.",
+    "ko": "Heat stroke = 의식 변화 + 고체온. 냉수 침수(cold-water immersion) 먼저, 이송은 그다음. 외우기: \"Cool first, transport second\".",
+    "src": "EHS"
+  },
+  {
+    "id": "JX-010",
+    "d": "PRIMARY",
+    "topic": "Toxicology",
+    "concept": "ventilate-before-naloxone",
+    "b": 1.5,
+    "lvl": "X",
+    "type": "mc",
+    "stem": "A 31-year-old man is found in a public restroom. He is unresponsive to pain, has pinpoint pupils, and a syringe is on the floor. He has a carotid pulse of 56. His breathing is 4 shallow breaths per minute, and his lips are blue. SpO2 78%. You have naloxone available. What should you do FIRST?",
+    "opts": [
+      "Give naloxone intranasally per protocol and wait for him to wake up",
+      "Open his airway and begin ventilations with a BVM and oxygen",
+      "Perform a sternal rub to stimulate breathing",
+      "Place him in the recovery position and monitor his breathing"
+    ],
+    "ans": 1,
+    "key": "In opioid overdose with a pulse and inadequate breathing, ventilate first; naloxone is added, not substituted.",
+    "why": "His immediate threat is hypoxia from respiratory depression. Bag-mask ventilation with oxygen corrects it right away, while naloxone takes minutes to work and may not fully restore breathing.",
+    "wrong": [
+      "Naloxone is appropriate, but waiting for it to work leaves him hypoxic and bradycardic; ventilation must start first.",
+      "",
+      "A sternal rub may briefly increase breathing but does not deliver adequate tidal volume.",
+      "The recovery position is for a patient breathing adequately; RR 4 with cyanosis needs ventilation."
+    ],
+    "path": "Opioids depress the brainstem respiratory center. Hypoxia then slows the heart; the bradycardia here is a warning that cardiac arrest may follow.",
+    "prin": "Breathing problem → fix breathing. Then add the antidote. Reassess after naloxone because it can wear off before the opioid does.",
+    "trap": "Treating the poison before the airway because the antidote is in your hand.",
+    "ko": "Opioid OD + 맥박 있음 + 호흡 부족 → BVM 먼저, naloxone은 추가. 외우기: \"Air before Narcan\". 서맥 = 저산소 → 심정지 직전 경고.",
+    "src": "AHA"
+  },
+  {
+    "id": "JX-011",
+    "d": "PRIMARY",
+    "topic": "Pediatrics",
+    "concept": "pediatric-respiratory-failure",
+    "b": 1,
+    "lvl": "C",
+    "type": "mc",
+    "stem": "A 4-year-old boy with asthma has been wheezing for two days. On arrival his mother says he was \"working hard to breathe\" an hour ago, but now he is quiet and sleepy. He opens his eyes only when you rub his sternum. RR 12, faint wheezes, HR 168, SpO2 85%, skin mottled. What is the MOST appropriate intervention?",
+    "opts": [
+      "Assist with his prescribed albuterol inhaler with a spacer",
+      "Apply oxygen by pediatric nonrebreather mask and transport",
+      "Allow him to rest in his mother's lap to reduce his oxygen demand",
+      "Assist his ventilations with a pediatric BVM and supplemental oxygen"
+    ],
+    "ans": 3,
+    "key": "A child who becomes quiet and sleepy with a falling RR is in respiratory failure and needs assisted ventilation.",
+    "why": "A tired child whose RR drops from fast to 12 with decreased responsiveness is no longer compensating. He cannot breathe adequately on his own, so positive-pressure ventilation is required.",
+    "wrong": [
+      "He cannot take an effective inhaled dose with a falling RR and decreased responsiveness.",
+      "A nonrebreather depends on adequate spontaneous breathing, which he no longer has.",
+      "Calming is right for a distressed but compensating child; this child is failing.",
+      ""
+    ],
+    "path": "Children compensate with fast breathing and heavy work of breathing until the respiratory muscles tire. Rising CO2 then causes drowsiness, and the RR falls just before respiratory arrest.",
+    "prin": "Respiratory distress → oxygen and calm. Respiratory failure → ventilate. Pediatric arrest is usually respiratory first.",
+    "trap": "Reading the slower RR and quieter wheezes as improvement.",
+    "ko": "아이가 조용해지고 졸리며 RR이 떨어짐 = 좋아진 게 아니라 respiratory failure. → pediatric BVM. 외우기: \"조용한 천식 아이가 가장 위험\". 소아 심정지는 대부분 호흡 문제에서 시작.",
+    "src": "AHA",
+    "ch": 10
+  },
+  {
+    "id": "JX-012",
+    "d": "SECONDARY",
+    "topic": "Geriatrics",
+    "concept": "anticoagulant-older-adult-fall",
+    "b": 0,
+    "lvl": "A",
+    "type": "mc",
+    "stem": "An 82-year-old woman tripped over a rug and fell from standing, striking her forehead on a table. She has a small hematoma above her right eye. She is alert and oriented, GCS 15, and denies losing consciousness. BP 152/88, HR 84, RR 16. Her medications include apixaban, metoprolol and atorvastatin. Which finding MOST increases concern for a serious injury?",
+    "opts": [
+      "Her blood pressure of 152/88",
+      "Her heart rate of 84",
+      "Her use of apixaban",
+      "The small size of the forehead hematoma"
+    ],
+    "ans": 2,
+    "key": "An older adult on an anticoagulant who strikes her head is at high risk for intracranial bleeding even when she looks well.",
+    "why": "Apixaban impairs clotting, so a minor head strike can cause a slowly expanding brain bleed. The 2021 field triage guideline lists anticoagulant use and older adults with significant head impact as risk factors that favor a trauma center.",
+    "wrong": [
+      "Mild hypertension is common in older adults and does not itself point to injury.",
+      "HR 84 may be blunted by metoprolol, which hides tachycardia rather than causing concern on its own.",
+      "",
+      "Hematoma size does not reflect bleeding inside the skull."
+    ],
+    "path": "Brain atrophy with age stretches the bridging veins, which tear easily. With anticoagulation the bleed keeps expanding, and symptoms may appear hours later.",
+    "prin": "Medication history changes the risk of a mechanism that looks minor. Reassess mental status serially.",
+    "trap": "Being reassured by GCS 15. Also, the beta-blocker can mask tachycardia.",
+    "ko": "노인 + 항응고제(apixaban/Eliquis, warfarin) + 머리 부딪힘 = 뇌출혈 고위험. GCS 15이어도 안심 금지. 외우기: \"Blood thinner + head = trauma center 고려\". Metoprolol은 빈맥을 가림.",
+    "src": "FTG"
+  },
+  {
+    "id": "JX-013",
+    "d": "TREAT",
+    "topic": "Obstetrics",
+    "concept": "prolapsed-cord-relieve-pressure",
+    "b": 1.5,
+    "lvl": "X",
+    "type": "mc",
+    "stem": "A 28-year-old woman at 39 weeks says her water just broke. When you check for crowning, you see a loop of umbilical cord at the vaginal opening. You can feel a pulse in the cord. No baby part is visible. She has an urge to push. What should the EMT do FIRST?",
+    "opts": [
+      "Gently push the cord back into the vagina and cover the opening",
+      "Have her push with the next contraction to deliver the baby quickly",
+      "With a gloved hand, lift the presenting part off the cord and place her with hips elevated",
+      "Clamp the cord in two places and cut between the clamps"
+    ],
+    "ans": 2,
+    "key": "With a prolapsed cord, keep the baby's presenting part off the cord and elevate the mother's hips; tell her not to push.",
+    "why": "The baby's head is compressing the cord against the pelvis and cutting off fetal blood flow. Lifting the presenting part and elevating the hips (or knee-chest position) relieves the pressure; maintain it, give oxygen per protocol and transport rapidly.",
+    "wrong": [
+      "Pushing the cord back in can damage it and does not relieve compression.",
+      "Pushing drives the head down onto the cord and stops fetal circulation.",
+      "",
+      "Cutting the cord stops the baby's only oxygen supply before delivery."
+    ],
+    "path": "The cord vessels carry all fetal oxygen. Compression or vasospasm (from cold or handling) cuts flow, causing fetal hypoxia and bradycardia within minutes.",
+    "prin": "Protect the baby's oxygen supply first, then transport; this cannot be fixed in the field.",
+    "trap": "Treating it like a normal delivery and encouraging pushing.",
+    "ko": "Prolapsed cord = 아기 머리가 탯줄 누름 → 장갑 낀 손으로 머리를 들어 올리고 엉덩이를 높게(knee-chest), 힘주기 금지, 빠른 이송. 외우기: \"Lift, tilt, don't push\".",
+    "src": "STD",
+    "ch": 37
+  },
+  {
+    "id": "JX-014",
+    "d": "SCENE",
+    "topic": "Scene safety",
+    "concept": "carbon-monoxide-withdraw",
+    "b": -0.5,
+    "lvl": "A",
+    "type": "mc",
+    "stem": "In January you respond to a home where a family of four all have headaches, nausea and dizziness. The power has been out since last night, and you hear a generator running in the attached garage. While assessing the first patient in the kitchen, your partner says she suddenly feels lightheaded. What should you do FIRST?",
+    "opts": [
+      "Leave the house with your partner and request the fire department",
+      "Apply nonrebreather masks to all four patients inside the home",
+      "Open the windows and continue your assessment",
+      "Check everyone's SpO2 to find out who is most affected"
+    ],
+    "ans": 0,
+    "key": "When rescuers develop symptoms, the scene is unsafe; withdraw and call resources with proper respiratory protection.",
+    "why": "A generator in an attached garage plus symptoms in everyone, including your partner, points to carbon monoxide. You cannot help anyone if you become a patient, so leave and request the fire department for entry and removal.",
+    "wrong": [
+      "",
+      "Treating patients inside keeps you and your partner in the toxic atmosphere.",
+      "Opening windows does not remove CO fast enough and keeps you exposed.",
+      "Standard pulse oximetry cannot tell carboxyhemoglobin from oxyhemoglobin and often reads falsely normal."
+    ],
+    "path": "Carbon monoxide binds hemoglobin far more tightly than oxygen, so blood carries less oxygen even though SpO2 may read normal. The brain and heart are affected first.",
+    "prin": "Scene safety is reassessed continuously; your safety comes before the patient's.",
+    "trap": "Trusting a normal SpO2, or staying inside to treat because the patients are sick.",
+    "ko": "모두 두통 + 실내 발전기 + 파트너까지 어지러움 = CO 중독, 현장 위험 → 즉시 철수, 소방 요청. SpO2는 CO에서 정상처럼 보임. 외우기: \"내가 환자 되면 아무도 못 구한다\".",
+    "src": "STD",
+    "ch": 12
+  },
+  {
+    "id": "JX-015",
+    "d": "OPS",
+    "topic": "Mass casualty",
+    "concept": "start-radial-pulse-immediate",
+    "b": 0.5,
+    "lvl": "C",
+    "type": "mc",
+    "stem": "You are the first unit at a bus crash with many injured adults and are using START triage. Which patient should be tagged IMMEDIATE (red)?",
+    "opts": [
+      "A man with an open forearm fracture who walked to the assembly area when directed",
+      "A woman who is not breathing and does not breathe after you reposition her airway",
+      "A man breathing 18 per minute with no radial pulse who follows simple commands",
+      "A woman breathing 24 per minute with a radial pulse who follows simple commands"
+    ],
+    "ans": 2,
+    "key": "In START, an absent radial pulse (or capillary refill over 2 seconds) makes an adult IMMEDIATE even if breathing and mental status are normal.",
+    "why": "START moves through walking, respirations, perfusion and mental status. A breathing patient without a radial pulse is failing perfusion and is tagged immediate.",
+    "wrong": [
+      "Anyone who can walk is tagged minor (green) at first, regardless of a fracture.",
+      "An adult who does not breathe after airway repositioning is tagged expectant/deceased (black) in START.",
+      "",
+      "RR under 30, radial pulse present and following commands is delayed (yellow)."
+    ],
+    "path": "Loss of the radial pulse suggests systolic pressure low enough to compromise peripheral perfusion, an early marker of decompensating shock.",
+    "prin": "In an MCI, do the most good for the most people; triage, do not treat beyond airway opening and hemorrhage control.",
+    "trap": "Tagging the open fracture red because it looks bad. Walking = green first.",
+    "ko": "START: 걷는다 → 초록. 호흡 없음(기도 열어도) → 검정. RR >30 → 빨강. 요골맥박 없음(또는 CRT >2초) → 빨강. 명령 못 따름 → 빨강. 나머지 → 노랑. 외우기: \"RPM — 30, 2, Can do\".",
+    "src": "START"
+  },
+  {
+    "id": "JX-016",
+    "d": "SCENE",
+    "topic": "Mechanism of injury",
+    "concept": "death-same-compartment",
+    "b": 0,
+    "lvl": "A",
+    "type": "mc",
+    "stem": "A sedan struck a tree at moderate speed. The restrained 40-year-old driver is alert with neck soreness but no midline tenderness. BP 128/82, HR 98, RR 18. The front-seat passenger in the same car was pronounced dead at the scene. Which finding by itself MOST supports transport to a trauma center for the driver?",
+    "opts": [
+      "Deployment of the front airbags",
+      "Death of the passenger in the same passenger compartment",
+      "The driver's heart rate of 98",
+      "Damage to the front bumper and hood"
+    ],
+    "ans": 1,
+    "key": "A death in the same passenger compartment is a high-risk crash criterion for trauma center transport under the 2021 field triage guideline.",
+    "why": "If the forces in the vehicle were enough to kill one occupant, others shared those forces and may have hidden injuries. The 2021 guideline lists death in the passenger compartment as a high-risk auto crash criterion.",
+    "wrong": [
+      "Airbag deployment shows a significant impact but is not a field triage criterion by itself.",
+      "",
+      "HR 98 is mildly elevated and could reflect stress; it is not a triage criterion.",
+      "Front-end damage alone does not indicate occupant compartment intrusion."
+    ],
+    "path": "Occupants in the same compartment experience similar deceleration. Injuries to the aorta, liver, spleen or brain may not show early signs.",
+    "prin": "Mechanism raises suspicion; use the triage guideline to decide destination, not appearance alone.",
+    "trap": "Being reassured by normal vital signs and an alert patient.",
+    "ko": "같은 차 안에서 사망자 = 고위험 사고 → trauma center. 외우기: \"옆 사람이 죽을 만큼의 힘을 나도 받았다\". 정상 활력징후에 속지 말 것.",
+    "src": "FTG",
+    "ch": 12
+  },
+  {
+    "id": "JX-017",
+    "d": "PRIMARY",
+    "topic": "Chest trauma",
+    "concept": "open-chest-wound-priority",
+    "b": 1,
+    "lvl": "C",
+    "type": "mc",
+    "stem": "A 26-year-old man was stabbed during a fight; police have secured the scene. He is anxious and speaking in short sentences. You see a bubbling wound on the right side of his chest that makes a sucking sound with each breath, a 3-inch forearm laceration that is oozing dark blood, and a swollen, deformed left wrist. RR 30, HR 118, SpO2 90%. Which finding requires immediate intervention?",
+    "opts": [
+      "The oozing forearm laceration",
+      "The swollen, deformed left wrist",
+      "His SpO2 of 90%",
+      "The sucking chest wound"
+    ],
+    "ans": 3,
+    "key": "An open (sucking) chest wound is a primary-assessment life threat; seal it immediately with an occlusive dressing.",
+    "why": "Air entering through the chest wall collapses the lung and impairs breathing. Covering the wound with an occlusive dressing at once, then monitoring for tension pneumothorax, treats the threat; oxygen helps only after the leak is sealed.",
+    "wrong": [
+      "Dark oozing blood is venous and controllable with direct pressure after the chest wound is sealed.",
+      "A deformed wrist is not life-threatening and is splinted in the secondary assessment.",
+      "The low SpO2 is a result of the chest wound; oxygen alone will not fix it while air enters the chest.",
+      ""
+    ],
+    "path": "Negative pressure during inhalation pulls air through the wound into the pleural space. The lung collapses, and if air keeps entering without escaping, pressure builds toward a tension pneumothorax.",
+    "prin": "Fix life threats as you find them in the primary assessment; treat the cause, not the number.",
+    "trap": "Choosing the SpO2 because it is a number. The wound is causing it.",
+    "ko": "Sucking chest wound = 숨 쉴 때마다 공기가 흉강으로 → occlusive dressing 즉시. 이후 tension pneumothorax 감시(호흡곤란↑ 시 드레싱 한쪽을 잠깐 떼기, 프로토콜대로). 외우기: \"구멍 막고, 압력 감시\".",
+    "src": "STD",
+    "ch": 13
+  },
+  {
+    "id": "JX-018",
+    "d": "TREAT",
+    "topic": "Cardiac arrest",
+    "concept": "arrest-during-transport",
+    "b": 1.5,
+    "lvl": "X",
+    "type": "mc",
+    "stem": "You are transporting a 66-year-old man with chest pain. He has received aspirin and is on oxygen. Midway to the hospital he suddenly becomes unresponsive. He is not breathing normally and you cannot feel a carotid pulse within 10 seconds. The AED is mounted in the patient compartment. What should you do FIRST?",
+    "opts": [
+      "Begin chest compressions and have the driver pull over so the AED can be applied and used",
+      "Assist with one of his nitroglycerin tablets under the tongue",
+      "Recheck for a pulse at the radial and femoral sites for 30 seconds",
+      "Give two rescue breaths with the BVM, then check the pulse again"
+    ],
+    "ans": 0,
+    "key": "Recognize arrest, start compressions immediately, and get the AED on; stop the vehicle for analysis and shock.",
+    "why": "He is pulseless and not breathing normally, so CPR starts now. The AED should be applied as soon as possible, with the ambulance stopped because vehicle motion can interfere with rhythm analysis.",
+    "wrong": [
+      "",
+      "Nitroglycerin is never given to a pulseless patient; it lowers blood pressure and cannot reach the heart without circulation.",
+      "A pulse check is limited to 10 seconds; checking other sites only delays compressions.",
+      "Adult CPR begins with compressions, not breaths; breaths first delays circulation."
+    ],
+    "path": "Sudden collapse in a patient with acute coronary syndrome is most often ventricular fibrillation from ischemic myocardium. Survival falls with every minute until defibrillation.",
+    "prin": "Early CPR and early defibrillation are the links that change survival; nothing else comes first.",
+    "trap": "Continuing the chest pain treatment plan after the patient's condition has changed.",
+    "ko": "이송 중 심정지 → 즉시 가슴압박 + 차 세우고 AED. 분석 중 차량 진동이 방해. 외우기: \"멈춘 심장 → 차도 멈춘다\". 맥박 없는 환자에게 nitro 절대 금지.",
+    "src": "AHA"
+  },
+  {
+    "id": "JX-019",
+    "d": "TREAT",
+    "topic": "Diabetic emergencies",
+    "concept": "no-oral-glucose-unable-to-swallow",
+    "b": 1.5,
+    "lvl": "X",
+    "type": "mc",
+    "stem": "A 67-year-old man who takes insulin is found by his daughter on the bedroom floor. He responds only to painful stimuli with moaning. Snoring respirations at 14 per minute, adequate depth. HR 104, BP 138/80, skin cool and diaphoretic. Blood glucose 42 mg/dL. Paramedics are 15 minutes away. Which plan is MOST appropriate?",
+    "opts": [
+      "Place oral glucose between his cheek and gum and repeat it in 10 minutes",
+      "Open his airway, insert a nasopharyngeal airway, give oxygen, withhold oral glucose, and transport or meet ALS for IV dextrose",
+      "Have his daughter mix sugar in juice and help him sip it slowly",
+      "Give 324 mg of aspirin and recheck his glucose in 15 minutes"
+    ],
+    "ans": 1,
+    "key": "Oral glucose requires a patient who is awake enough to swallow and protect the airway; otherwise manage the airway and get ALS.",
+    "why": "He cannot protect his airway, so any oral sugar could be aspirated. Your job is to open and maintain his airway, oxygenate, and get him to IV or IM glucose by ALS or the hospital as fast as possible.",
+    "wrong": [
+      "Oral glucose in a patient who responds only to pain risks airway obstruction and aspiration.",
+      "",
+      "Liquids given to a patient who cannot swallow are an aspiration hazard.",
+      "Aspirin has no role in hypoglycemia."
+    ],
+    "path": "Severe hypoglycemia starves the brain of fuel, lowering consciousness and the gag reflex. A sympathetic surge causes the cool, diaphoretic skin and tachycardia.",
+    "prin": "Airway first; give a medication only when the indication and the safe route are both present.",
+    "trap": "Seeing a glucose of 42 and reaching for oral glucose without checking whether he can swallow.",
+    "ko": "저혈당이어도 삼키지 못하면(통증에만 반응) oral glucose 금지 → 기도 확보(NPA), O2, ALS 요청. 외우기: \"Sugar는 삼킬 수 있을 때만\". 코골이 호흡 = 기도 부분 폐쇄.",
+    "src": "STD",
+    "ch": 14
+  },
+  {
+    "id": "JX-020",
+    "d": "OPS",
+    "topic": "Legal and ethical",
+    "concept": "informed-refusal",
+    "b": -0.5,
+    "lvl": "A",
+    "type": "mc",
+    "stem": "A 54-year-old man called 911 for chest pressure that lasted 20 minutes and has now resolved. He is alert, oriented to person, place, time and event, and has not been drinking. Vital signs are normal. He says he feels fine and does not want to go to the hospital. What is the MOST appropriate action?",
+    "opts": [
+      "Transport him anyway because chest pain may be a heart attack",
+      "Have him sign the refusal form, then leave since he feels fine",
+      "Explain the possible risks, including death, encourage transport, offer medical direction contact, and document an informed refusal",
+      "Ask law enforcement to place him in protective custody for transport"
+    ],
+    "ans": 2,
+    "key": "A competent adult may refuse care, but the refusal must be informed: explain risks, try to persuade, involve medical direction, and document.",
+    "why": "He has decision-making capacity, so forcing transport would be unlawful. Your duty is to make sure he understands the risks of refusing, encourage him to reconsider, follow protocol for medical direction, and document thoroughly, including telling him to call back anytime.",
+    "wrong": [
+      "Transporting a competent adult against his will can be considered assault or false imprisonment.",
+      "A signature without explaining the risks is not an informed refusal and exposes the patient and crew.",
+      "",
+      "Protective custody applies to patients without capacity or who are a danger to themselves; he has capacity."
+    ],
+    "path": "Resolved chest pressure can still be acute coronary syndrome; unstable angina and NSTEMI may produce symptoms that come and go before a larger event.",
+    "prin": "Respect autonomy while protecting the patient: capacity + information + documentation.",
+    "trap": "Accepting a quick signature because the patient looks well.",
+    "ko": "판단 능력 있는 성인 = 거부 가능. 단, informed refusal: 위험(사망 포함) 설명 → 설득 → medical direction → 기록 → \"언제든 다시 911\". 외우기: \"설명 없는 서명은 거부가 아니다\".",
+    "src": "STD"
+  }
+]

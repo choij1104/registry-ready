@@ -13,13 +13,13 @@ Practice for the NREMT EMT cognitive exam and psychomotor skills. Published by H
 - **Listen mode** — questions, choices and answers read aloud (native TTS on Android).
 - **Memory cards** — 51 cards with a memory hook each.
 
-250 original items. None are taken from the NREMT item pool. Resuscitation content follows the
+270 original items (including a 20-item clinical judgment set). None are taken from the NREMT item pool. Resuscitation content follows the
 2025 AHA Guidelines for CPR and ECC.
 
 ## Layout
 - `src/` — `domains.js`, `cards.js`, `audio.js`, `engine.js` (grading, CAT, spaced review, analysis), `skills.js`,
   `ui.js`, `template.html`
-- `items/` — item bank JSON (250 items), spec, validators
+- `items/` — item bank JSON (270 items; `JX.json` = clinical judgment set with pathophysiology, priority principle, exam trap and Korean notes), spec, validators
 - `build.py` — assembles `index.html` (the web app, also the Claude artifact page)
 - `privacy.html` — privacy policy (GitHub Pages)
 - `android/` — Google Play build; see `android/PLAY.md`

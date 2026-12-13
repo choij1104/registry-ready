@@ -13,5 +13,6 @@ const SRC = {
   START: "START / JumpSTART mass-casualty triage",
   ERG: "Emergency Response Guidebook (PHMSA)",
   FTG: "2021 National Guideline for the Field Triage of Injured Patients",
-  SMR: "2018 ACS-COT/ACEP/NAEMSP joint statement on spinal motion restriction"
+  SMR: "2018 ACS-COT/ACEP/NAEMSP joint statement on spinal motion restriction",
+  EHS: "2018 consensus statement, Prehospital Care of Exertional Heat Stroke (Prehosp Emerg Care)"
 };

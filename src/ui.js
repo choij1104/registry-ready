@@ -184,7 +184,11 @@ function player(item, { feedback, onDone, footer, practice }) {
       item.type === "order" && !ok ? h("ol", { style: "margin:0;padding-left:20px" }, item.opts.map(s => h("li", null, s))) : null,
       item.key ? h("p", { class: "keyline" }, h("span", { class: "label" }, "Core principle"), h("br"), item.key) : null,
       h("p", null, item.why),
-      h("p", { class: "muted", style: "font-size:.85rem" }, "Reference: " + (SRC[item.src] || item.src)));
+      item.path ? h("p", null, h("span", { class: "label" }, "Pathophysiology"), h("br"), item.path) : null,
+      item.prin ? h("p", null, h("span", { class: "label" }, "Priority principle"), h("br"), item.prin) : null,
+      item.trap ? h("p", { class: "trapline" }, h("span", { class: "label" }, "Exam trap"), h("br"), item.trap) : null,
+      item.ko ? h("p", { class: "koline", lang: "ko" }, h("span", { class: "label" }, "한국어 해설"), h("br"), item.ko) : null,
+      h("p", { class: "muted", style: "font-size:.85rem" }, "Reference: " + (SRC[item.src] || item.src) + (item.ch ? ` · Pearson Prehospital Emergency Care 12e, Ch ${item.ch}` : "")));
     const next = h("button", { class: "btn primary", onclick: () => { AUDIO.stop(); onDone(ok, resp); } }, "Next");
     const more = practice && rel.length ? h("button", { class: "btn", onclick: () => { AUDIO.stop(); practice(rel, ok); } }, `Practice this principle (${rel.length})`) : null;
     const say = (item.type === "mc" || item.type === "mr") ? speakButton("Listen to explanation", () => answerSpeech(item, perm)) : speakButton("Listen to explanation", () => `${item.key || ""} ${item.why}`);
@@ -284,6 +288,10 @@ function viewStudy() {
       h("h2", null, "Memory cards"),
       h("p", { class: "muted" }, `${CARDS.length} cards for the lists, criteria and numbers. ${cardsDue().length} due now.`),
       h("div", { class: "chips" }, h("button", { class: "chip", onclick: () => openCards(null) }, "All decks"), decks.map(d => h("button", { class: "chip", onclick: () => openCards(d) }, d)))),
+    h("section", { class: "panel" },
+      h("h2", null, "Clinical judgment set"),
+      h("p", { class: "muted" }, `${JUDGE.length} scenario questions at exam difficulty: what to do FIRST, what is MOST appropriate, what is of GREATEST concern. Answers and explanations appear only after you answer.`),
+      h("div", { class: "row" }, h("button", { class: "btn primary", onclick: () => startSet("drill", shuffle(JUDGE.slice()), "Clinical judgment set") }, "Start the set"))),
     h("section", { class: "panel" },
       h("h2", null, "Domain drill"),
       h("p", { class: "muted" }, "Ten questions with feedback after each one."),
@@ -488,6 +496,7 @@ function startSet(mode, items, title) {
   ctx = { mode, items, i: 0, right: 0, missed: [], title: title || "Review set" };
   stepSet();
 }
+const JUDGE = BANK.filter(i => i.lvl);
 function startDrill(d) {
   const pool = BANK.filter(i => i.d === d);
   const scored = shuffle(pool).sort((a, b) => ((S.srs[a.id]?.box ?? -1) - (S.srs[b.id]?.box ?? -1)));

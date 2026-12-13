@@ -2,7 +2,7 @@
 import json, pathlib, sys
 R = pathlib.Path(__file__).parent
 s = R / 'src'
-parts = ['SC', 'PA1', 'PA2', 'SA', 'TT', 'OP']
+parts = ['SC', 'PA1', 'PA2', 'SA', 'TT', 'OP', 'JX']
 bank = []
 for p in parts:
     f = R / 'items' / f'{p}.json'
@@ -10,7 +10,7 @@ for p in parts:
         bank += json.loads(f.read_text())
     else:
         print(f'warning: {f.name} missing', file=sys.stderr)
-keep = ['id', 'd', 'topic', 'concept', 'b', 'type', 'stem', 'opts', 'ans', 'cols', 'rows', 'key', 'why', 'wrong', 'src']
+keep = ['id', 'd', 'topic', 'concept', 'b', 'type', 'stem', 'opts', 'ans', 'cols', 'rows', 'key', 'why', 'wrong', 'src', 'lvl', 'path', 'prin', 'trap', 'ko', 'ch']
 bank = [{k: it[k] for k in keep if k in it} for it in bank]
 bank_js = (s / 'domains.js').read_text() + '\nconst BANK = ' + json.dumps(bank, ensure_ascii=False, separators=(',', ':')) + ';\n'
 t = (s / 'template.html').read_text()
